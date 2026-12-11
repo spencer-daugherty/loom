@@ -104,7 +104,8 @@
       "@type": "MobileApplication",
       "@id": "https://loomlife.us/#app",
       "name": "Loom: Life Manager",
-      "operatingSystem": "iOS 17.0 or later",
+      "operatingSystem": "iOS 17.0 or later (iPhone only)",
+      "availableOnDevice": "iPhone",
       "applicationCategory": "Productivity",
       "url": "https://loomlife.us/",
       "downloadUrl": "https://apps.apple.com/us/app/loom-life-manager/id6759817760",
@@ -179,7 +180,7 @@
           "name": "Is Loom available for Android or on the web?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Loom is available for iPhone through the App Store. If Android or web access is a current requirement, Loom is not the right fit today."
+            "text": "Loom is available only for iPhone through the App Store. Android and web access are not available."
           }
         }
       ]
@@ -5704,6 +5705,18 @@
   </style>
   <link rel="stylesheet" href="/assets/site-navigation.css?v=20260816-2">
   <link rel="stylesheet" href="/assets/comparison-graphics.css?v=20260722-4">
+
+  <style id="preview-copy-readability">
+    #system .section-head p, #features .section-head p,
+    #integrations .section-head p, #research .section-head p { font-size: 1.02rem; }
+    #features .card p, #integrations .card p,
+    #research .founder-story, #research .research-evidence li > span,
+    #compare .comparison-section-subtitle, #compare .comparison-card-copy p,
+    #latest-articles .journal-item p { font-size: 1rem; }
+    @media (max-width: 640px) {
+      .hero, .ambassador-banner-dismissed .hero { min-height: 0; align-items: start; }
+    }
+  </style>
 </head>
 <body>
 
@@ -5762,13 +5775,12 @@
             </div>
             <small class="rating-date">Checked September 9, 2026</small>
           </div>
-          <p class="hero-category">Life management app for goals, habits, tasks, and purpose.</p>
           <h1 class="hero-kicker">Your life is not a to-do list.</h1>
           <p class="lead">
-            Turn life's chaos into clarity with one iPhone life management system that connects what matters to what you do each day.
+            Loom Life Manager is a life management app for iPhone. Connect your Goals, daily habits and weekly Action Plans.
           </p>
-          <p class="lead seo-lead">
-            Purpose, fulfillment areas, goals, action plans, Little Wins, reflection, and LoomAI guidance work together instead of living in separate apps.
+          <p class="lead seo-lead" style="font-size:1rem;">
+            Choose your week from Capture. Keep the rest for later.
           </p>
           <div class="hero-actions">
             <div class="hero-button-row">
@@ -5782,7 +5794,7 @@
                   fetchpriority="high"
                   src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83">
               </a>
-              <a class="button secondary" href="#system" data-hero-cta data-page-type="homepage" data-target-keyword="Life management app" data-cta-position="hero-secondary">See how Loom works</a>
+              <a class="button secondary" href="#system" data-hero-cta data-page-type="homepage" data-target-keyword="Life management app" data-cta-position="hero-secondary">How it works</a>
             </div>
           </div>
         </div>
@@ -5794,9 +5806,15 @@
       <div class="shell">
         <div class="section-head">
           <div>
-            <h2>One life management system for your goals, habits, and tasks.</h2>
+            <h2>Connect what matters to your week.</h2>
             <p>
-              Loom starts with what drives you, organizes the life areas that need attention, then connects each area to goals, daily Little Wins, and focused Action Plans.
+              Start with your Purpose and Fulfillment Areas. Choose what matters this week.
+            </p>
+            <p style="margin-top:16px;font-size:1rem;">
+              Goal: read more. Weekly Result: finish one chapter. Actions: choose a book; read the chapter. Little Win: read daily.
+            </p>
+            <p style="margin-top:16px;font-size:1rem;">
+              Go deeper: <a href="/articles/how-to-turn-a-goal-into-an-action-plan/">Goals into Action Plans</a> · <a href="/articles/goals-vs-habits-vs-tasks/">Goals, habits and tasks</a>.
             </p>
           </div>
         </div>
@@ -5984,9 +6002,9 @@
       <div class="shell">
         <div class="section-head">
           <div>
-            <h2>A goal tracker, habit tracker, task planner, and reflection system in one.</h2>
+            <h2>A place for every part of life.</h2>
             <p>
-              Loom is not another place to dump tasks. It is a practical system you can return to every day.
+              Set direction. Choose your week. Build habits. Reflect.
             </p>
           </div>
         </div>
@@ -5999,7 +6017,7 @@
               </svg>
             </span>
             <h3>Purpose</h3>
-            <p>Define your life vision and passions: what you love, vow, thrill toward, and refuse to tolerate.</p>
+            <p>Name what drives you and the life you want.</p>
           </article>
           <article class="card step">
             <span class="step-icon" aria-hidden="true">
@@ -6013,7 +6031,7 @@
               </svg>
             </span>
             <h3>Fulfillment Areas</h3>
-            <p>Organize 3-7 core life areas like career, health, wealth, relationships, faith, learning, service, home, and custom areas.</p>
+            <p>Connect work, health, relationships and the life areas you choose.</p>
           </article>
           <article class="card step">
             <span class="step-icon" aria-hidden="true">
@@ -6027,7 +6045,7 @@
               </svg>
             </span>
             <h3>Goals</h3>
-            <p>Turn direction into real targets with timelines, progress, and context tied back to the life areas they support.</p>
+            <p>Set a target in the life area it supports.</p>
           </article>
           <article class="card step">
             <span class="step-icon" aria-hidden="true">
@@ -6036,7 +6054,7 @@
               </svg>
             </span>
             <h3>Action Plans</h3>
-            <p>Move from goals and captured tasks into focused execution with due dates, people, places, attachments, duration, musts, and status.</p>
+            <p>Choose weekly actions and group them around a meaningful Result.</p>
           </article>
           <article class="card step little-wins-step">
             <div class="little-wins-stack" aria-hidden="true">
@@ -6045,7 +6063,7 @@
               <span class="little-win-mini"></span>
             </div>
             <h3>Little Wins</h3>
-            <p>Create small daily acts like walking, sleeping enough, writing, gratitude, prayer, or reaching out to a friend.</p>
+            <p>Build daily habits, from a walk to reaching out.</p>
           </article>
           <article class="card step">
             <span class="step-icon" aria-hidden="true">
@@ -6057,14 +6075,14 @@
               </svg>
             </span>
             <h3>Reflections</h3>
-            <p>Review what worked, what fell behind, what needs to change, and whether actions still match what matters.</p>
+            <p>Review your week and decide what to change.</p>
           </article>
           <article class="card step">
             <span class="step-icon" aria-hidden="true">
               <img src="assets/landing/loomai-logo-256.png" alt="" width="182" height="256" loading="lazy" decoding="async">
             </span>
             <h3>LoomAI</h3>
-            <p>Get guidance for planning, rewrites, priorities, Little Wins, stuck areas, and purpose or fulfillment insights.</p>
+            <p>Get contextual help with planning, priorities and rewrites.</p>
           </article>
           <article class="card step">
             <span class="step-icon" aria-hidden="true">
@@ -6078,7 +6096,7 @@
               </svg>
             </span>
             <h3>Capture</h3>
-            <p>Keep tasks, information, commitments, links, attachments, and anything you need to remember in one navigable place.</p>
+            <p>Keep tasks, links and commitments together until you choose them.</p>
           </article>
         </div>
       </div>
@@ -6088,16 +6106,16 @@
       <div class="shell">
         <div class="section-head">
           <div>
-            <h2>Health signals and AI support, when they help.</h2>
+            <h2>Support for your plans.</h2>
             <p>
-              Loom keeps the system grounded. Integrations support your actions instead of replacing your judgment.
+              Optional health signals. Contextual AI help. You stay in control.
             </p>
           </div>
         </div>
 
         <div class="grid two">
           <article class="card integration-card">
-            <h3>Health goals with real signals</h3>
+            <h3>Apple Health</h3>
             <div class="integration-art health-badge">
               <img
                 src="https://developer.apple.com/licensing-trademarks/works-with-apple-health/images/badge-standard_2x.png"
@@ -6108,12 +6126,12 @@
                 decoding="async">
             </div>
             <p>
-              Connect Apple Health to make health goals easier to track and act on. Loom can use the metrics you permit, like steps, workouts, sleep, and weight, so you can build goals such as losing weight, training consistently, walking more, or completing weekly workouts.
+              With your permission, use Apple Health metrics such as steps, workouts, sleep and weight to support your health goals.
             </p>
           </article>
 
           <article class="card integration-card">
-            <h3>LoomAI planning intelligence</h3>
+            <h3>LoomAI</h3>
             <div class="integration-art apple-intelligence">
               <img
                 class="loomai-integration-logo"
@@ -6133,7 +6151,7 @@
                 decoding="async">
             </div>
             <p>
-              LoomAI understands the context of your Loom system, so it can help clarify goals, turn ideas into action plans, suggest Little Wins, rewrite messy notes, prioritize what matters, and find your next best move. On supported devices, LoomAI can use Apple Intelligence while keeping Apple platform privacy protections in place.
+              Get contextual help with planning, priorities, notes and Little Wins. On supported iPhones, LoomAI can use Apple Intelligence with Apple’s platform privacy protections.
             </p>
           </article>
         </div>
@@ -6144,9 +6162,9 @@
       <div class="shell">
         <div class="section-head">
           <div>
-            <h2>Designed around evidence. Built for real life.</h2>
+            <h2>Research-informed. Built for real life.</h2>
             <p>
-              Established research informs Loom&rsquo;s design principles; the product turns them into a connected daily system that stays practical.
+              Research informs the design. Your life shapes how you use it.
             </p>
           </div>
         </div>
@@ -6154,9 +6172,9 @@
         <div class="research-grid">
           <article class="card accent-top founder-card">
             <span class="research-card-label">The reason Loom exists</span>
-            <h3>Why Loom exists: to End Stress and Live Fulfilled.</h3>
+            <h3>End Stress and Live Fulfilled.</h3>
             <p class="founder-story">
-              As a DC-based business leader with expanding responsibilities and high-growth goals, I needed a practical way to keep growth, health, relationships, and daily work connected. I built Loom to make that structure simple enough to use in real life.
+              I built Loom to keep growth, health, relationships and daily work connected as my responsibilities grew.
             </p>
             <p class="fine-print">End Stress and Live Fulfilled is Loom&rsquo;s original founding theme. Loom is independently designed around that goal.</p>
             <div class="founder-signature">
@@ -6170,19 +6188,19 @@
 
           <article class="card research-card">
             <span class="research-card-label">Research foundations</span>
-            <h3>Principles you can see in the product.</h3>
+            <h3>Research in practice.</h3>
             <ul class="research-evidence" aria-label="Research that informs Loom design principles">
               <li>
                 <a href="https://doi.org/10.1037/0003-066X.57.9.705">Goal setting and feedback <span class="research-citation">Locke &amp; Latham, 2002</span></a>
-                <span>Clear goals, appropriate challenge, and progress feedback inform Loom&rsquo;s connected goal views.</span>
+                <span>Clear goals and feedback inform Loom&rsquo;s goal views.</span>
               </li>
               <li>
                 <a href="https://doi.org/10.1016/S0065-2601(06)38002-1">Implementation intentions <span class="research-citation">Gollwitzer &amp; Sheeran, 2006</span></a>
-                <span>Planning when and how to act informs the path from goals to Action Plans.</span>
+                <span>Planning when and how to act informs Action Plans.</span>
               </li>
               <li>
                 <a href="https://doi.org/10.1002/ejsp.674">Habit formation in daily life <span class="research-citation">Lally et al., 2010</span></a>
-                <span>Repeating actions in a consistent context informs Little Wins and daily progress.</span>
+                <span>Repeated actions in a steady context inform Little Wins.</span>
               </li>
             </ul>
             <p class="research-disclaimer">
@@ -6293,8 +6311,8 @@
       <div class="shell">
         <div class="section-head comparison-section-head">
           <div>
-            <h2>See why Loom is the better life-management system.</h2>
-            <p class="comparison-section-subtitle">Nothing compares to Loom&rsquo;s connected approach. Other apps cover pieces or require templates and manual setup; Loom connects purpose, goals, daily action, reflection, health signals, and LoomAI by default.</p>
+            <h2>Compare Loom with other apps.</h2>
+            <p class="comparison-section-subtitle">See how a connected life system differs from task lists, workspaces and habit trackers.</p>
           </div>
         </div>
 
@@ -6316,7 +6334,7 @@
             <div class="comparison-card-copy">
               <span class="comparison-kicker">One connected system</span>
               <h3>Your whole life, connected.</h3>
-              <p>Purpose, goals, Action Plans, Little Wins, health, and LoomAI move together.</p>
+              <p>Keep your life areas, Goals and weekly actions connected.</p>
             </div>
           </article>
           <article class="card comparison-card comparison-point comparison-point-flow">
@@ -6336,8 +6354,8 @@
             </div>
             <div class="comparison-card-copy">
               <span class="comparison-kicker">Built-in guidance</span>
-              <h3>Ready without the setup.</h3>
-              <p>Skip templates and dashboards. Move from intent to action with a guided daily flow.</p>
+              <h3>A guided way to plan.</h3>
+              <p>Use a guided flow for your daily planning.</p>
             </div>
           </article>
           <article class="card comparison-card comparison-point comparison-point-alignment">
@@ -6351,7 +6369,7 @@
             <div class="comparison-card-copy">
               <span class="comparison-kicker">Purpose-led progress</span>
               <h3>Progress with meaning.</h3>
-              <p>Keep daily actions tied to your life areas, goals, and who you want to become.</p>
+              <p>Keep daily actions tied to what matters.</p>
             </div>
           </article>
         </div>
@@ -6570,9 +6588,9 @@
         <div class="journal-heading">
           <div>
             <span class="journal-kicker">New from Loom</span>
-            <h2 id="latest-articles-heading">Clearer ways to plan, act, and reflect.</h2>
+            <h2 id="latest-articles-heading">Ideas for your week.</h2>
           </div>
-          <a class="journal-all-link" href="/articles/">Browse all articles <span aria-hidden="true">&rarr;</span></a>
+          <a class="journal-all-link" href="/articles/">All articles <span aria-hidden="true">&rarr;</span></a>
         </div>
 
         <div class="journal-grid">
@@ -6583,7 +6601,7 @@
               <time datetime="2026-07-27">July 27, 2026</time>
             </div>
             <h3><a href="/articles/overwhelmed-by-your-to-do-list/" data-article-link data-source-slug="homepage" data-destination-slug="overwhelmed-by-your-to-do-list" data-content-cluster="task-overload" data-link-position="latest-articles">Why to-do lists become overwhelming</a></h3>
-            <p>Separate Capture from commitment and give important actions the context they need.</p>
+            <p>Keep Capture separate from this week’s commitments.</p>
           </article>
 
           <article class="journal-item">
@@ -6592,8 +6610,8 @@
               <span>Goals and action</span>
               <time datetime="2026-08-11">Updated August 11, 2026</time>
             </div>
-            <h3><a href="/articles/goals-vs-habits-vs-tasks/" data-article-link data-source-slug="homepage" data-destination-slug="goals-vs-habits-vs-tasks" data-content-cluster="goals-action" data-link-position="latest-articles" data-position-id="goals-habits-tasks">Goals vs. habits vs. tasks: what is the difference?</a></h3>
-            <p>Compare outcomes, finite work, and repeatable actions, then see how they connect in one practical plan.</p>
+            <h3><a href="/articles/goals-vs-habits-vs-tasks/" data-article-link data-source-slug="homepage" data-destination-slug="goals-vs-habits-vs-tasks" data-content-cluster="goals-action" data-link-position="latest-articles" data-position-id="goals-habits-tasks">Goals, habits and tasks</a></h3>
+            <p>Know the difference between outcomes, actions and habits.</p>
           </article>
 
           <article class="journal-item">
@@ -6603,7 +6621,7 @@
               <time datetime="2026-07-27">July 27, 2026</time>
             </div>
             <h3><a href="/articles/how-to-turn-a-goal-into-an-action-plan/" data-article-link data-source-slug="homepage" data-destination-slug="how-to-turn-a-goal-into-an-action-plan" data-content-cluster="goals-action" data-link-position="latest-articles">Turn a goal into visible action</a></h3>
-            <p>Clarify the finish line, choose the Musts, and make the next useful progress visible.</p>
+            <p>Choose a Result and the actions it needs.</p>
           </article>
 
           <article class="journal-item">
@@ -6613,7 +6631,7 @@
               <time datetime="2026-07-27">July 27, 2026</time>
             </div>
             <h3><a href="/articles/small-daily-actions-for-big-goals/" data-article-link data-source-slug="homepage" data-destination-slug="small-daily-actions-for-big-goals" data-content-cluster="little-wins" data-link-position="latest-articles">Make progress possible on ordinary days</a></h3>
-            <p>Use a few small repeatable actions that remain useful when life is busy.</p>
+            <p>Build habits that fit busy days.</p>
           </article>
         </div>
       </div>
@@ -6658,7 +6676,7 @@
         <details>
           <summary>Is Loom available for Android or on the web?</summary>
           <div class="faq-copy">
-            Loom is available for iPhone through the App Store. If Android or web access is a current requirement, Loom is not the right fit today.
+            Loom is available only for iPhone through the App Store. Android and web access are not available.
           </div>
         </details>
       </div>
